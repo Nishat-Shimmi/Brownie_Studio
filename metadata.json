@@ -1,0 +1,6 @@
+{
+  "name": "Khurma & Co.",
+  "description": "Naturally sweet. Deeply chocolatey. Homemade brownies sweetened with whole Medjool and Khalas dates in Dhaka, Bangladesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
